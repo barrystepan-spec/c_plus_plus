@@ -1,39 +1,57 @@
-# Build
-*.o
-*.obj
+# Компилятор и собранные программы
 *.exe
 *.out
-*.app
-a.out
+*.o
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.pch
+*.tlog
+*.log
+*.res
+*.lib
+*.a
+*.so
+*.dylib
+*.dll
+*.exp
+*.app/
 hello
+
+# Папки сборки
 build/
+bin/
+obj/
 Debug/
 Release/
 x64/
 x86/
-*.pdb
-*.ilk
-*.idb
-
-# IDE / editor
-.vs/
-.vscode/
-*.code-workspace
-.idea/
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
+out/
+cmake-build-*/
 CMakeFiles/
 CMakeCache.txt
-cmake-build-*/
+cmake_install.cmake
 
-# OS
+# Локальные данные среды; файлы проектов .sln/.vcxproj сохраняются
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+.vscode/
+.idea/
+
+# Система и временные файлы
 .DS_Store
 Thumbs.db
-desktop.ini
-
-# Temporary
 *.tmp
-*.log
 *~
+__pycache__/
+*.pyc
+
+# Локальные секреты
+.env
+.env.*
+!.env.example
