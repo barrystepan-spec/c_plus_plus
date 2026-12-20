@@ -1,0 +1,39 @@
+# Build
+*.o
+*.obj
+*.exe
+*.out
+*.app
+a.out
+hello
+build/
+Debug/
+Release/
+x64/
+x86/
+*.pdb
+*.ilk
+*.idb
+
+# IDE / editor
+.vs/
+.vscode/
+*.code-workspace
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary
+*.tmp
+*.log
+*~
